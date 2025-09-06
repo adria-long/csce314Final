@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="768.0" prefWidth="1198.0" styleClass="admin-panel-background" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.AdminController">
+   <children>
+      <Text layoutX="439.0" layoutY="120.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome to the Admin Panel">
+         <font>
+            <Font name="Brush Script MT Italic" size="36.0" />
+         </font>
+      </Text>
+      <Button fx:id="slot_1_restock_button" layoutX="282.0" layoutY="183.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" stylesheets="@styles.css" text="Slot 1 Restock" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="slot_2_restock_button" layoutX="387.0" layoutY="183.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" stylesheets="@styles.css" text="Slot 2 Restock" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="slot_5_restock_button" layoutX="282.0" layoutY="324.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" text="Slot 5 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="slot_7_restock_button" layoutX="282.0" layoutY="396.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" text="Slot 7 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="slot_3_restock_button" layoutX="282.0" layoutY="253.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" stylesheets="@styles.css" text="Slot 3 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="slot_4_restock_button" layoutX="387.0" layoutY="253.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" stylesheets="@styles.css" text="Slot 4 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="slot_6_restock_button" layoutX="387.0" layoutY="324.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" text="Slot 6 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="slot_8_restock_button" layoutX="387.0" layoutY="396.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="69.0" styleClass="restock-by-slot-button" text="Slot 8 Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="gc_restock_button" layoutX="482.0" layoutY="183.0" mnemonicParsing="false" prefHeight="66.0" prefWidth="72.0" styleClass="restock-by-slot-button" text="Grilled Cheese Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="coke_restock_button" layoutX="572.0" layoutY="183.0" mnemonicParsing="false" prefHeight="66.0" prefWidth="72.0" styleClass="restock-by-slot-button" text="Coke Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="water_restock_button" layoutX="482.0" layoutY="269.0" mnemonicParsing="false" prefHeight="66.0" prefWidth="72.0" styleClass="restock-by-slot-button" text="Water Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="sprite_restock_button" layoutX="572.0" layoutY="269.0" mnemonicParsing="false" prefHeight="66.0" prefWidth="72.0" styleClass="restock-by-slot-button" text="Sprite Restock" textAlignment="CENTER" wrapText="true" />
+      <Button fx:id="rootbeer_restock_button" layoutX="528.0" layoutY="350.0" mnemonicParsing="false" prefHeight="66.0" prefWidth="72.0" styleClass="restock-by-slot-button" text="Root Beer Restock" textAlignment="CENTER" wrapText="true" />
+      <Label layoutX="317.0" layoutY="145.0" text="Restock by Slot" underline="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="gc_sold_label" layoutX="702.0" layoutY="183.0" text="Grilled Cheese Sold: 0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="water_sold_label" layoutX="735.0" layoutY="210.0" text="Water Sold: 0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="coke_sold_label" layoutX="738.0" layoutY="240.0" text="Coke Sold: 0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="sprite_sold_label" layoutX="735.0" layoutY="270.0" text="Sprite Sold: 0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="rootbeer_sold_label" layoutX="719.0" layoutY="300.0" text="Root Beer Sold: 0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="total_revenue_label" layoutX="704.0" layoutY="435.0" text="Total Revenue: $0.00">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="499.0" layoutY="144.0" text="Restock by Item" underline="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="723.0" layoutY="145.0" text="Sales Tracking" underline="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="most_popular_label" layoutX="701.0" layoutY="324.0" prefHeight="59.0" prefWidth="174.0" text="Most Popular Item: X" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="least_popular_label" layoutX="701.0" layoutY="375.0" prefHeight="59.0" prefWidth="173.0" text="Least Popular Item: X" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="reset_button" layoutX="561.0" layoutY="498.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="79.0" styleClass="reset-button" stylesheets="@styles.css" text="Reset Sales" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

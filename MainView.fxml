@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.MainController">
+   <children>
+      <Text layoutX="1020.0" layoutY="225.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Menu" AnchorPane.bottomAnchor="482.8359375" AnchorPane.leftAnchor="1045.0" AnchorPane.rightAnchor="164.5" AnchorPane.topAnchor="193.0078125">
+         <font>
+            <Font name="Brush Script MT Italic" size="36.0" />
+         </font>
+      </Text>
+      <Text layoutX="191.0" layoutY="99.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Grilly Cheese Food Truck" AnchorPane.bottomAnchor="610.1875" AnchorPane.leftAnchor="191.0" AnchorPane.rightAnchor="819.25" AnchorPane.topAnchor="70.5625">
+         <font>
+            <Font name="Brush Script MT Italic" size="32.0" />
+         </font>
+      </Text>
+      <VBox layoutX="125.0" layoutY="222.0" prefHeight="126.0" prefWidth="100.0">
+         <children>
+            <ImageView fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@grilledcheese.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="gc_price_1" text="Grilled Cheese X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="grilledCheeseLabel1" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="240.0" layoutY="222.0" prefHeight="130.0" prefWidth="100.0">
+         <children>
+            <ImageView fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@grilledcheese.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="gc_price_2" text="Grilled Cheese X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="grilledCheeseLabel2" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <Button fx:id="grilledCheeseButton" layoutX="979.0" layoutY="249.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="68.0" styleClass="grilled-cheese-button" stylesheets="@styles.css" text="Grilled Cheese" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <VBox layoutX="130.0" layoutY="355.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="itemImage5" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@cokebottle.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="coke_price_1" prefHeight="18.0" prefWidth="101.0" text="Coke X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel5" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="230.0" layoutY="355.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="itemImage6" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@cokebottle.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="coke_price_2" prefHeight="18.0" prefWidth="101.0" text="Coke X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel6" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <Button fx:id="cokeButton" layoutX="1103.0" layoutY="249.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="68.0" styleClass="coke-button" stylesheets="@styles.css" text="Coke">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <VBox layoutX="335.0" layoutY="355.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="itemImage7" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@spritebottle.jpg" />
+               </image>
+            </ImageView>
+            <Label id="itemPrice7" fx:id="sprite_price" prefHeight="18.0" prefWidth="101.0" text="Sprite X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel7" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <Button fx:id="spriteButton" layoutX="979.0" layoutY="332.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="68.0" styleClass="sprite-button" stylesheets="@styles.css" text="Sprite">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <VBox layoutX="440.0" layoutY="355.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="itemImage8" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@rootbeerbottle.jpg" />
+               </image>
+            </ImageView>
+            <Label fx:id="rb_price" prefHeight="18.0" prefWidth="101.0" text="Root Beer X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel8" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="345.0" layoutY="222.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="itemImage3" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@waterbottle.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="water_price_1" prefHeight="18.0" prefWidth="101.0" text="Water X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel3" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="440.0" layoutY="222.0" prefHeight="137.0" prefWidth="100.0">
+         <children>
+            <ImageView id="ItemImage4" fitHeight="91.0" fitWidth="92.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@waterbottle.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="water_price_2" prefHeight="18.0" prefWidth="101.0" text="Water X" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+            <Label fx:id="itemLabel4" prefHeight="16.0" prefWidth="102.0" text="Item Amount: X">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <Button fx:id="rootBeerButton" layoutX="1103.0" layoutY="331.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="68.0" styleClass="root-beer-button" stylesheets="@styles.css" text="Root Beer" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="waterButton" layoutX="1041.0" layoutY="410.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="68.0" styleClass="water-button" stylesheets="@styles.css" text="Water">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="adminPanelButton" layoutX="684.0" layoutY="399.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="74.0" styleClass="admin-panel-button" stylesheets="@styles.css" text="Admin Panel" textAlignment="CENTER" wrapText="true" />
+      <Label fx:id="total_revenue_label" layoutX="1003.0" layoutY="503.0" text="Total Revenue: X">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

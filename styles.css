@@ -1,0 +1,56 @@
+.root{
+    -fx-background-image: url("foodtruckbackground.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+
+}
+
+.admin-panel-background{
+    -fx-background-image: url("adminbackground.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.admin-panel-button{
+    -fx-background-color: orange;
+    -fx-background-radius:20;
+}
+
+.grilled-cheese-button{
+    -fx-background-color: #ffdc98;
+    -fx-background-radius:3;
+}
+
+.water-button{
+    -fx-background-color: #ffdc98;
+    -fx-background-radius:3;
+}
+
+.coke-button{
+    -fx-background-color: #ffdc98;
+    -fx-background-radius:3;
+}
+
+.sprite-button{
+    -fx-background-color: #ffdc98;
+    -fx-background-radius:3;
+}
+
+.root-beer-button{
+    -fx-background-color: #ffdc98;
+    -fx-background-radius:3;
+}
+
+.restock-by-slot-button{
+    -fx-background-color: #ffdc98;
+    -fx-font-weight: bold;
+    -fx-background-radius:10;
+    -fx-border-color: black;   
+}
+
+.reset-button{
+    -fx-background-radius:10;
+    -fx-background-color: gray;
+}

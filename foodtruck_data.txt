@@ -1,0 +1,6 @@
+0.00
+Grilled Cheese,0,32,32
+Water,0,16,16
+Sprite,0,16
+Coke,0,16,16
+Root Beer,0,16
